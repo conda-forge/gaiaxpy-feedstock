@@ -1,5 +1,5 @@
 {% set name = "gaiaxpy" %}
-{% set version = "2.2.0" %}
+{% set version = "3.0.0" %}
 {% set readme = load_file_regex(load_file="README.md", regex_pattern="(?s).*") %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/gaiaxpy-{{ version }}.tar.gz
-  sha256: 7ec15fd1ccbc6d6d4f6fe19b92f1f430bb5c982890f261199cbcbf5ef94a9cc2
+  sha256: b94d786b8bfabb0471b17931f51254e054705b6102f491a98b59332625ef2ffe
 
 build:
   noarch: python
